@@ -137,8 +137,9 @@ fun DrawScope.renderGame(engine: GameEngine) {
                 )
 
                 // Grass top
-                if (cell.type == BlockType.GRASS && cell.type.accentColor != null) {
-                    drawRect(cell.type.accentColor, Offset(x, y), Size(tile + 0.8f, 14f))
+                val accent = cell.type.accentColor
+                if (cell.type == BlockType.GRASS && accent != null) {
+                    drawRect(accent, Offset(x, y), Size(tile + 0.8f, 14f))
                     drawRect(Color(0xFF15803D), Offset(x, y + 12f), Size(tile + 0.8f, 4f))
                 }
 
